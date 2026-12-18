@@ -1,0 +1,5 @@
+[project]
+name = "loopmax-lab"
+version = "0.1.0"
+description = "Simulation of LoopMax: shallow-depth parallel speculative drafting for looped Transformers (arXiv:2612.11533)"
+requires-python = ">=3.9"
